@@ -1,1 +1,4 @@
-Table of Contents
+# Table of Contents
+
+### [Fees](https://github.com/hshtgbrendo/pubhub/wiki/Fees)
+### [States](https://github.com/hshtgbrendo/pubhub/wiki/States)
